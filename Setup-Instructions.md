@@ -50,12 +50,14 @@ Then you build it using maven. Either open the directory in a command window and
 Add plugin
 Add the plugin to the cockpit by adding the following dependency to the dependencies (not dependencyManagement!) in pom.xml in the camunda webapp directory:
 
-`<dependency>`
-      `<groupId>org.camunda.bpm.cockpit.plugin</groupId>`
-      `<artifactId>cockpit-plugin</artifactId>`
-      `<version>1.0.0</version>`
-      `<scope>runtime</scope>`
-`</dependency>`
+```
+<dependency>
+      <groupId>org.camunda.bpm.cockpit.plugin</groupId>
+      <artifactId>cockpit-plugin</artifactId>
+      <version>1.0.0</version>
+      <scope>runtime</scope>
+</dependency>
+```
 
 Rebuild
 Rebuild the camunda-webapp by running the command grunt again in the webapp directory again, and then setting up the server with: `mvn jetty:run -Pdevelop`.
