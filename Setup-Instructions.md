@@ -1,6 +1,4 @@
-# Tomcat
-
-### Install:	
+# Required Downloads
 Java (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Maven (https://maven.apache.org/download.cgi)
@@ -8,6 +6,15 @@ Maven (https://maven.apache.org/download.cgi)
 NodeJS (https://nodejs.org/en/)
 
 git (https://git-scm.com/downloads)
+
+# WildFly
+
+
+
+# Tomcat
+
+### Install:	
+
 
 Then install grunt globally in the command line (as administrator) with the command:
 
