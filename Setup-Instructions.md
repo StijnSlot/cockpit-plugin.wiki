@@ -49,3 +49,9 @@ Rebuild
 Rebuild the camunda-webapp by running the command grunt again in the webapp directory again, and then setting up the server with: `mvn jetty:run -Pdevelop`.
 
 Now if it all worked, at the cockpit dashboard you should see a custom plugin.
+
+
+### Tutorials used: 
+https://github.com/camunda/camunda-bpm-webapp
+
+https://github.com/camunda/camunda-bpm-examples/tree/master/cockpit/cockpit-sample-plugin
