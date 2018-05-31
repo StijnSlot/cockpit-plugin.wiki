@@ -1,13 +1,18 @@
 # Tomcat
-Required
-Install:	
+
+### Install:	
 Java (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
 Maven (https://maven.apache.org/download.cgi)
+
 NodeJS (https://nodejs.org/en/)
+
 git (https://git-scm.com/downloads)
 
 Then install grunt globally in the command line (as administrator) with the command:
-npm install -g grunt-cli
+
+`npm install -g grunt-cli`
+
 (if npm is not recognized as a command you need to add the nodejs directory to the PATH in environment variables)
 
 Camunda webapp
