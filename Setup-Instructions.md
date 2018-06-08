@@ -11,7 +11,7 @@ git (https://git-scm.com/downloads)
 
 ### Install:
 
-1. Download the wildfly distribution
+1. Download the [wildfly distribution](https://camunda.org/release/camunda-bpm/)
 2. Unzip it in your directory 
 3. Download the appropriate release from [Centaur Customized Cockpit](https://github.com/martincekodhima/customised-wildfly-camunda-webapp/releases)
 4. Copy the war file into `/server/wildfly-10.1.0.Final/standalone/deployments/`
