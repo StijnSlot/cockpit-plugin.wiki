@@ -15,7 +15,8 @@ git (https://git-scm.com/downloads)
 2. Unzip it in your directory 
 3. Download the appropriate release from [Centaur Customized Cockpit](https://github.com/martincekodhima/customised-wildfly-camunda-webapp/releases)
 4. Copy the war file into `/server/wildfly-10.1.0.Final/standalone/deployments/`
-5. Start the server using `./start-camunda.sh`
+5. Delete the file `camunda-webapp-jboss-7.9.0.war` in `/server/wildfly-10.1.0.Final/standalone/deployments/`
+6. Start the server using `./start-camunda.bat`
 
 
 # Tomcat
